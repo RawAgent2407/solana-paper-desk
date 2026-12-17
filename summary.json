@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17T10:59:06Z",
+ "updated": "2026-12-17T21:13:59Z",
  "paper_only": true,
- "recordings": 21,
- "tokens": 2752,
+ "recordings": 23,
+ "tokens": 3038,
  "start_balance": 197.0,
  "stats": {
   "trades": 18,
@@ -20,10 +20,10 @@
   "stuck": 0
  },
  "decisions_by_stage": {
-  "SCOUT": 1574,
-  "FILTER": 1145,
+  "SCOUT": 1756,
+  "FILTER": 1248,
   "SIM": 19,
-  "REVIEW": 14
+  "REVIEW": 15
  },
  "runs": [
   {
@@ -163,6 +163,20 @@
    "file": "rec_49975495032.jsonl",
    "tokens": 126,
    "start": 1797481516,
+   "trades": 0,
+   "net_pnl": 0
+  },
+  {
+   "file": "rec_50026726795.jsonl",
+   "tokens": 137,
+   "start": 1797501698,
+   "trades": 0,
+   "net_pnl": 0
+  },
+  {
+   "file": "rec_50090732269.jsonl",
+   "tokens": 149,
+   "start": 1797521879,
    "trades": 0,
    "net_pnl": 0
   }
@@ -370,50 +384,50 @@
  "filter_counterfactual": [
   {
    "reason": "TOP10_CONCENTRATION",
-   "n": 479,
-   "avg_ret_pct": -11.47,
-   "win_pct": 13.2
+   "n": 498,
+   "avg_ret_pct": -11.86,
+   "win_pct": 12.7
   },
   {
    "reason": "LOW_LIQUIDITY",
-   "n": 447,
-   "avg_ret_pct": -14.44,
-   "win_pct": 10.3
+   "n": 465,
+   "avg_ret_pct": -15.03,
+   "win_pct": 9.2
   },
   {
    "reason": "LOW_VOLUME",
-   "n": 407,
-   "avg_ret_pct": -10.92,
-   "win_pct": 12.0
-  },
-  {
-   "reason": "LP_NOT_LOCKED",
-   "n": 33,
-   "avg_ret_pct": -5.44,
-   "win_pct": 21.2
-  },
-  {
-   "reason": "SCORE_BELOW_THRESHOLD",
-   "n": 13,
-   "avg_ret_pct": -11.95,
-   "win_pct": 15.4
+   "n": 427,
+   "avg_ret_pct": -11.59,
+   "win_pct": 10.5
   },
   {
    "reason": "UNVERIFIED",
-   "n": 8,
-   "avg_ret_pct": -12.92,
-   "win_pct": 0.0
+   "n": 35,
+   "avg_ret_pct": -16.18,
+   "win_pct": 11.4
   },
   {
-   "reason": "MINT_AUTHORITY_ACTIVE",
-   "n": 7,
-   "avg_ret_pct": -1.61,
+   "reason": "LP_NOT_LOCKED",
+   "n": 34,
+   "avg_ret_pct": -6.35,
+   "win_pct": 20.6
+  },
+  {
+   "reason": "SCORE_BELOW_THRESHOLD",
+   "n": 14,
+   "avg_ret_pct": -12.58,
    "win_pct": 14.3
   },
   {
    "reason": "FREEZE_AUTHORITY_ACTIVE",
    "n": 7,
    "avg_ret_pct": -3.57,
+   "win_pct": 14.3
+  },
+  {
+   "reason": "MINT_AUTHORITY_ACTIVE",
+   "n": 7,
+   "avg_ret_pct": -1.61,
    "win_pct": 14.3
   }
  ]
