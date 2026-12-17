@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:56:35Z",
+ "updated": "2026-12-17T10:59:06Z",
  "paper_only": true,
  "recordings": 21,
  "tokens": 2752,
@@ -26,13 +26,6 @@
   "REVIEW": 14
  },
  "runs": [
-  {
-   "file": "rec_44537295328.jsonl",
-   "tokens": 0,
-   "start": null,
-   "trades": 0,
-   "net_pnl": 0
-  },
   {
    "file": "rec_44538044131.jsonl",
    "tokens": 122,
