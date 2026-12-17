@@ -50,16 +50,14 @@ jobs:
           cd databranch
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add recordings
+          (cd .. && python -m desk.summary databranch/recordings databranch/summary.json) || true
+          git add recordings summary.json
           git commit -m "recording ${GITHUB_RUN_ID}" || exit 0
           for i in 1 2 3; do git pull --rebase origin data && git push origin data && break; sleep 5; done
-      - name: Chain next run
+      - name: Chain next run (endless until STOP file on data branch)
         if: always() && steps.stop.outputs.stop != '1'
         env:
           GH_TOKEN: ${{ github.token }}
-          LEFT: ${{ inputs.runs_left }}
           MINUTES: ${{ inputs.minutes }}
         run: |
-          if [ "$LEFT" -gt 0 ]; then
-            gh workflow run record.yml --ref main -f minutes="$MINUTES" -f runs_left="$((LEFT-1))"
-          fi
+          for i in 1 2 3 4 5; do gh workflow run record.yml --ref main -f minutes="$MINUTES" -f runs_left=999 && break; sleep 30; done
