@@ -1,0 +1,427 @@
+{
+ "updated": "2026-12-17T10:56:35Z",
+ "paper_only": true,
+ "recordings": 21,
+ "tokens": 2752,
+ "start_balance": 197.0,
+ "stats": {
+  "trades": 18,
+  "wins": 9,
+  "losses": 9,
+  "win_rate": 50.0,
+  "net_pnl": 11.2953,
+  "end_equity": 208.2953,
+  "return_pct": 5.7337,
+  "max_dd_pct": 4.6153,
+  "fees": 6.0229,
+  "avg_win": 3.2187,
+  "avg_loss": -1.9637,
+  "worst": -2.8158,
+  "stuck": 0
+ },
+ "decisions_by_stage": {
+  "SCOUT": 1574,
+  "FILTER": 1145,
+  "SIM": 19,
+  "REVIEW": 14
+ },
+ "runs": [
+  {
+   "file": "rec_44537295328.jsonl",
+   "tokens": 0,
+   "start": null,
+   "trades": 0,
+   "net_pnl": 0
+  },
+  {
+   "file": "rec_44538044131.jsonl",
+   "tokens": 122,
+   "start": 1795096442,
+   "trades": 5,
+   "net_pnl": -0.6206
+  },
+  {
+   "file": "rec_44598945901.jsonl",
+   "tokens": 131,
+   "start": 1795116615,
+   "trades": 1,
+   "net_pnl": 7.1761
+  },
+  {
+   "file": "rec_44651084462.jsonl",
+   "tokens": 120,
+   "start": 1795136792,
+   "trades": 0,
+   "net_pnl": 0
+  },
+  {
+   "file": "rec_44689716317.jsonl",
+   "tokens": 123,
+   "start": 1795156966,
+   "trades": 2,
+   "net_pnl": 9.6918
+  },
+  {
+   "file": "rec_44734726371.jsonl",
+   "tokens": 134,
+   "start": 1795177142,
+   "trades": 0,
+   "net_pnl": 0
+  },
+  {
+   "file": "rec_44787830314.jsonl",
+   "tokens": 154,
+   "start": 1795197319,
+   "trades": 0,
+   "net_pnl": 0
+  },
+  {
+   "file": "rec_44837398819.jsonl",
+   "tokens": 149,
+   "start": 1795217490,
+   "trades": 1,
+   "net_pnl": -1.3836
+  },
+  {
+   "file": "rec_44869378596.jsonl",
+   "tokens": 138,
+   "start": 1795237662,
+   "trades": 0,
+   "net_pnl": 0
+  },
+  {
+   "file": "rec_44895711186.jsonl",
+   "tokens": 131,
+   "start": 1795257834,
+   "trades": 1,
+   "net_pnl": 1.8419
+  },
+  {
+   "file": "rec_44923983985.jsonl",
+   "tokens": 155,
+   "start": 1795278007,
+   "trades": 1,
+   "net_pnl": -2.5936
+  },
+  {
+   "file": "rec_44954086182.jsonl",
+   "tokens": 153,
+   "start": 1795298181,
+   "trades": 1,
+   "net_pnl": -2.0738
+  },
+  {
+   "file": "rec_44981098843.jsonl",
+   "tokens": 130,
+   "start": 1795318356,
+   "trades": 2,
+   "net_pnl": -0.7468
+  },
+  {
+   "file": "rec_49547910173.jsonl",
+   "tokens": 147,
+   "start": 1797340288,
+   "trades": 1,
+   "net_pnl": -1.633
+  },
+  {
+   "file": "rec_49619207233.jsonl",
+   "tokens": 174,
+   "start": 1797360462,
+   "trades": 0,
+   "net_pnl": 0
+  },
+  {
+   "file": "rec_49682949038.jsonl",
+   "tokens": 125,
+   "start": 1797380636,
+   "trades": 0,
+   "net_pnl": 0
+  },
+  {
+   "file": "rec_49730980770.jsonl",
+   "tokens": 114,
+   "start": 1797400809,
+   "trades": 0,
+   "net_pnl": 0
+  },
+  {
+   "file": "rec_49787374138.jsonl",
+   "tokens": 126,
+   "start": 1797420983,
+   "trades": 1,
+   "net_pnl": -2.8158
+  },
+  {
+   "file": "rec_49856042799.jsonl",
+   "tokens": 144,
+   "start": 1797441160,
+   "trades": 2,
+   "net_pnl": 4.4527
+  },
+  {
+   "file": "rec_49924784601.jsonl",
+   "tokens": 156,
+   "start": 1797461338,
+   "trades": 0,
+   "net_pnl": 0
+  },
+  {
+   "file": "rec_49975495032.jsonl",
+   "tokens": 126,
+   "start": 1797481516,
+   "trades": 0,
+   "net_pnl": 0
+  }
+ ],
+ "trades": [
+  {
+   "symbol": "Mandy",
+   "entry_t": 1795096562,
+   "exit_t": 1795096682,
+   "size": 15.76,
+   "exit_reason": "STOP",
+   "ret_pct": -11.85,
+   "net_pnl": -1.8677,
+   "fees": 0.2979,
+   "why": "STOP_NORMAL_LOSS"
+  },
+  {
+   "symbol": "OGTA",
+   "entry_t": 1795096502,
+   "exit_t": 1795096802,
+   "size": 15.76,
+   "exit_reason": "STOP",
+   "ret_pct": -11.84,
+   "net_pnl": -1.8657,
+   "fees": 0.2979,
+   "why": "WHIPSAW_STOPPED_THEN_RECOVERED"
+  },
+  {
+   "symbol": "GTASZN",
+   "entry_t": 1795096502,
+   "exit_t": 1795096982,
+   "size": 15.76,
+   "exit_reason": "TRAIL",
+   "ret_pct": 6.85,
+   "net_pnl": 1.0791,
+   "fees": 0.3277,
+   "why": "WIN"
+  },
+  {
+   "symbol": "ANTS",
+   "entry_t": 1795096502,
+   "exit_t": 1795097282,
+   "size": 15.76,
+   "exit_reason": "TRAIL",
+   "ret_pct": 0.63,
+   "net_pnl": 0.0998,
+   "fees": 0.3178,
+   "why": "WIN"
+  },
+  {
+   "symbol": "SC",
+   "entry_t": 1795107242,
+   "exit_t": 1795108082,
+   "size": 15.56,
+   "exit_reason": "TRAIL",
+   "ret_pct": 12.43,
+   "net_pnl": 1.9339,
+   "fees": 0.3323,
+   "why": "WIN"
+  },
+  {
+   "symbol": "OGTA",
+   "entry_t": 1795117215,
+   "exit_t": 1795118055,
+   "size": 15.71,
+   "exit_reason": "TRAIL",
+   "ret_pct": 45.68,
+   "net_pnl": 7.1761,
+   "fees": 0.3883,
+   "why": "WIN"
+  },
+  {
+   "symbol": "DCTY",
+   "entry_t": 1795157026,
+   "exit_t": 1795158466,
+   "size": 16.28,
+   "exit_reason": "STOP",
+   "ret_pct": -8.67,
+   "net_pnl": -1.4118,
+   "fees": 0.313,
+   "why": "STOP_NORMAL_LOSS"
+  },
+  {
+   "symbol": "Leonida",
+   "entry_t": 1795157026,
+   "exit_t": 1795159246,
+   "size": 16.28,
+   "exit_reason": "TRAIL",
+   "ret_pct": 68.2,
+   "net_pnl": 11.1036,
+   "fees": 0.4394,
+   "why": "WIN"
+  },
+  {
+   "symbol": "Buttcoin",
+   "entry_t": 1795223130,
+   "exit_t": 1795223370,
+   "size": 17.06,
+   "exit_reason": "STOP",
+   "ret_pct": -8.11,
+   "net_pnl": -1.3836,
+   "fees": 0.3289,
+   "why": "STOP_NORMAL_LOSS"
+  },
+  {
+   "symbol": "SHIT",
+   "entry_t": 1795273434,
+   "exit_t": 1795273734,
+   "size": 16.95,
+   "exit_reason": "TRAIL",
+   "ret_pct": 10.87,
+   "net_pnl": 1.8419,
+   "fees": 0.3593,
+   "why": "WIN"
+  },
+  {
+   "symbol": "HOUSE",
+   "entry_t": 1795290787,
+   "exit_t": 1795290847,
+   "size": 17.1,
+   "exit_reason": "STOP",
+   "ret_pct": -15.17,
+   "net_pnl": -2.5936,
+   "fees": 0.3175,
+   "why": "STOP_NORMAL_LOSS"
+  },
+  {
+   "symbol": "DESSA",
+   "entry_t": 1795316601,
+   "exit_t": 1795316721,
+   "size": 16.89,
+   "exit_reason": "STOP",
+   "ret_pct": -12.28,
+   "net_pnl": -2.0738,
+   "fees": 0.3186,
+   "why": "STOP_NORMAL_LOSS"
+  },
+  {
+   "symbol": "CATEMAS",
+   "entry_t": 1795319976,
+   "exit_t": 1795320096,
+   "size": 16.72,
+   "exit_reason": "STOP",
+   "ret_pct": -12.13,
+   "net_pnl": -2.0284,
+   "fees": 0.3156,
+   "why": "WHIPSAW_STOPPED_THEN_RECOVERED"
+  },
+  {
+   "symbol": "BLOB",
+   "entry_t": 1795332336,
+   "exit_t": 1795334556,
+   "size": 16.56,
+   "exit_reason": "TRAIL",
+   "ret_pct": 7.74,
+   "net_pnl": 1.2816,
+   "fees": 0.3458,
+   "why": "WIN"
+  },
+  {
+   "symbol": "TWO",
+   "entry_t": 1797340348,
+   "exit_t": 1797341608,
+   "size": 16.66,
+   "exit_reason": "STOP",
+   "ret_pct": -9.8,
+   "net_pnl": -1.633,
+   "fees": 0.3184,
+   "why": "STOP_NORMAL_LOSS"
+  },
+  {
+   "symbol": "BROK",
+   "entry_t": 1797429323,
+   "exit_t": 1797429743,
+   "size": 16.53,
+   "exit_reason": "STOP",
+   "ret_pct": -17.03,
+   "net_pnl": -2.8158,
+   "fees": 0.3038,
+   "why": "STOP_NORMAL_LOSS"
+  },
+  {
+   "symbol": "MCU",
+   "entry_t": 1797449140,
+   "exit_t": 1797452740,
+   "size": 16.31,
+   "exit_reason": "TIME",
+   "ret_pct": 17.09,
+   "net_pnl": 2.7879,
+   "fees": 0.356,
+   "why": "WIN"
+  },
+  {
+   "symbol": "SI",
+   "entry_t": 1797450100,
+   "exit_t": 1797453700,
+   "size": 16.31,
+   "exit_reason": "TIME",
+   "ret_pct": 10.21,
+   "net_pnl": 1.6648,
+   "fees": 0.3447,
+   "why": "WIN"
+  }
+ ],
+ "filter_counterfactual": [
+  {
+   "reason": "TOP10_CONCENTRATION",
+   "n": 479,
+   "avg_ret_pct": -11.47,
+   "win_pct": 13.2
+  },
+  {
+   "reason": "LOW_LIQUIDITY",
+   "n": 447,
+   "avg_ret_pct": -14.44,
+   "win_pct": 10.3
+  },
+  {
+   "reason": "LOW_VOLUME",
+   "n": 407,
+   "avg_ret_pct": -10.92,
+   "win_pct": 12.0
+  },
+  {
+   "reason": "LP_NOT_LOCKED",
+   "n": 33,
+   "avg_ret_pct": -5.44,
+   "win_pct": 21.2
+  },
+  {
+   "reason": "SCORE_BELOW_THRESHOLD",
+   "n": 13,
+   "avg_ret_pct": -11.95,
+   "win_pct": 15.4
+  },
+  {
+   "reason": "UNVERIFIED",
+   "n": 8,
+   "avg_ret_pct": -12.92,
+   "win_pct": 0.0
+  },
+  {
+   "reason": "MINT_AUTHORITY_ACTIVE",
+   "n": 7,
+   "avg_ret_pct": -1.61,
+   "win_pct": 14.3
+  },
+  {
+   "reason": "FREEZE_AUTHORITY_ACTIVE",
+   "n": 7,
+   "avg_ret_pct": -3.57,
+   "win_pct": 14.3
+  }
+ ]
+}
