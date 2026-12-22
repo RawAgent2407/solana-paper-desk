@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T02:09:59Z",
+ "updated": "2026-12-22T07:46:27Z",
  "paper_only": true,
- "recordings": 41,
- "tokens": 5455,
+ "recordings": 42,
+ "tokens": 5581,
  "start_balance": 197.0,
  "stats": {
   "trades": 18,
@@ -20,10 +20,10 @@
   "stuck": 0
  },
  "decisions_by_stage": {
-  "SCOUT": 3319,
-  "FILTER": 2095,
+  "SCOUT": 3405,
+  "FILTER": 2134,
   "SIM": 19,
-  "REVIEW": 22
+  "REVIEW": 23
  },
  "runs": [
   {
@@ -305,6 +305,13 @@
    "start": 1797885237,
    "trades": 0,
    "net_pnl": 0
+  },
+  {
+   "file": "rec_50951343256.jsonl",
+   "tokens": 126,
+   "start": 1797905425,
+   "trades": 0,
+   "net_pnl": 0
   }
  ],
  "trades": [
@@ -510,51 +517,51 @@
  "filter_counterfactual": [
   {
    "reason": "TOP10_CONCENTRATION",
-   "n": 823,
-   "avg_ret_pct": -13.7,
-   "win_pct": 9.5
+   "n": 840,
+   "avg_ret_pct": -13.96,
+   "win_pct": 9.8
   },
   {
    "reason": "LOW_LIQUIDITY",
-   "n": 796,
-   "avg_ret_pct": -16.48,
-   "win_pct": 7.4
+   "n": 811,
+   "avg_ret_pct": -16.59,
+   "win_pct": 7.2
   },
   {
    "reason": "LOW_VOLUME",
-   "n": 669,
-   "avg_ret_pct": -13.8,
-   "win_pct": 7.6
+   "n": 683,
+   "avg_ret_pct": -13.78,
+   "win_pct": 8.2
   },
   {
    "reason": "UNVERIFIED",
-   "n": 88,
-   "avg_ret_pct": -15.6,
-   "win_pct": 8.0
+   "n": 90,
+   "avg_ret_pct": -15.3,
+   "win_pct": 8.9
   },
   {
    "reason": "LP_NOT_LOCKED",
-   "n": 64,
-   "avg_ret_pct": -12.68,
-   "win_pct": 17.2
+   "n": 65,
+   "avg_ret_pct": -12.77,
+   "win_pct": 16.9
   },
   {
    "reason": "SCORE_BELOW_THRESHOLD",
-   "n": 21,
-   "avg_ret_pct": -12.37,
-   "win_pct": 19.0
-  },
-  {
-   "reason": "MINT_AUTHORITY_ACTIVE",
-   "n": 7,
-   "avg_ret_pct": -1.87,
-   "win_pct": 14.3
+   "n": 22,
+   "avg_ret_pct": -11.78,
+   "win_pct": 18.2
   },
   {
    "reason": "FREEZE_AUTHORITY_ACTIVE",
    "n": 7,
-   "avg_ret_pct": -3.64,
+   "avg_ret_pct": -3.73,
    "win_pct": 14.3
+  },
+  {
+   "reason": "MINT_AUTHORITY_ACTIVE",
+   "n": 7,
+   "avg_ret_pct": -1.59,
+   "win_pct": 28.6
   }
  ]
 }
