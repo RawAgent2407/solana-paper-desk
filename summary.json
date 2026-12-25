@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T21:28:00Z",
+ "updated": "2026-12-25T03:04:25Z",
  "paper_only": true,
- "recordings": 53,
- "tokens": 7132,
+ "recordings": 54,
+ "tokens": 7278,
  "start_balance": 197.0,
  "stats": {
   "trades": 19,
@@ -20,10 +20,10 @@
   "stuck": 0
  },
  "decisions_by_stage": {
-  "SCOUT": 4411,
-  "FILTER": 2670,
+  "SCOUT": 4505,
+  "FILTER": 2721,
   "SIM": 20,
-  "REVIEW": 31
+  "REVIEW": 32
  },
  "runs": [
   {
@@ -389,6 +389,13 @@
    "start": 1798127517,
    "trades": 0,
    "net_pnl": 0
+  },
+  {
+   "file": "rec_51670076832.jsonl",
+   "tokens": 146,
+   "start": 1798147703,
+   "trades": 0,
+   "net_pnl": 0
   }
  ],
  "trades": [
@@ -605,51 +612,51 @@
  "filter_counterfactual": [
   {
    "reason": "TOP10_CONCENTRATION",
-   "n": 1087,
-   "avg_ret_pct": -14.41,
-   "win_pct": 9.6
+   "n": 1110,
+   "avg_ret_pct": -14.35,
+   "win_pct": 9.5
   },
   {
    "reason": "LOW_LIQUIDITY",
-   "n": 1083,
-   "avg_ret_pct": -16.28,
-   "win_pct": 8.1
-  },
-  {
-   "reason": "LOW_VOLUME",
-   "n": 852,
-   "avg_ret_pct": -13.99,
-   "win_pct": 8.6
-  },
-  {
-   "reason": "UNVERIFIED",
-   "n": 100,
-   "avg_ret_pct": -15.25,
+   "n": 1108,
+   "avg_ret_pct": -16.12,
    "win_pct": 8.0
   },
   {
+   "reason": "LOW_VOLUME",
+   "n": 861,
+   "avg_ret_pct": -14.36,
+   "win_pct": 8.1
+  },
+  {
+   "reason": "UNVERIFIED",
+   "n": 103,
+   "avg_ret_pct": -15.46,
+   "win_pct": 7.8
+  },
+  {
    "reason": "LP_NOT_LOCKED",
-   "n": 81,
-   "avg_ret_pct": -13.8,
-   "win_pct": 14.8
+   "n": 82,
+   "avg_ret_pct": -12.81,
+   "win_pct": 17.1
   },
   {
    "reason": "SCORE_BELOW_THRESHOLD",
-   "n": 30,
-   "avg_ret_pct": -12.47,
-   "win_pct": 13.3
+   "n": 31,
+   "avg_ret_pct": -11.87,
+   "win_pct": 16.1
   },
   {
    "reason": "MINT_AUTHORITY_ACTIVE",
    "n": 8,
-   "avg_ret_pct": -3.41,
-   "win_pct": 12.5
+   "avg_ret_pct": -0.86,
+   "win_pct": 37.5
   },
   {
    "reason": "FREEZE_AUTHORITY_ACTIVE",
    "n": 7,
-   "avg_ret_pct": -5.41,
-   "win_pct": 14.3
+   "avg_ret_pct": -3.21,
+   "win_pct": 28.6
   }
  ]
 }
