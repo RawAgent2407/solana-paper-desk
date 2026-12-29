@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-28T20:48:25Z",
+ "updated": "2026-12-29T02:24:52Z",
  "paper_only": true,
- "recordings": 70,
- "tokens": 9207,
+ "recordings": 71,
+ "tokens": 9358,
  "start_balance": 197.0,
  "stats": {
   "trades": 19,
@@ -20,8 +20,8 @@
   "stuck": 0
  },
  "decisions_by_stage": {
-  "SCOUT": 5788,
-  "FILTER": 3362,
+  "SCOUT": 5879,
+  "FILTER": 3422,
   "SIM": 20,
   "REVIEW": 37
  },
@@ -508,6 +508,13 @@
    "start": 1798470741,
    "trades": 0,
    "net_pnl": 0
+  },
+  {
+   "file": "rec_52382579193.jsonl",
+   "tokens": 151,
+   "start": 1798490930,
+   "trades": 0,
+   "net_pnl": 0
   }
  ],
  "trades": [
@@ -724,44 +731,44 @@
  "filter_counterfactual": [
   {
    "reason": "LOW_LIQUIDITY",
-   "n": 1396,
-   "avg_ret_pct": -16.76,
-   "win_pct": 7.4
+   "n": 1420,
+   "avg_ret_pct": -16.79,
+   "win_pct": 7.3
   },
   {
    "reason": "TOP10_CONCENTRATION",
-   "n": 1383,
-   "avg_ret_pct": -15.02,
-   "win_pct": 8.0
+   "n": 1403,
+   "avg_ret_pct": -15.0,
+   "win_pct": 7.9
   },
   {
    "reason": "LOW_VOLUME",
-   "n": 1062,
-   "avg_ret_pct": -14.86,
-   "win_pct": 7.0
+   "n": 1077,
+   "avg_ret_pct": -14.8,
+   "win_pct": 7.1
   },
   {
    "reason": "UNVERIFIED",
    "n": 111,
-   "avg_ret_pct": -15.32,
+   "avg_ret_pct": -15.29,
    "win_pct": 7.2
   },
   {
    "reason": "LP_NOT_LOCKED",
-   "n": 95,
-   "avg_ret_pct": -11.67,
-   "win_pct": 14.7
+   "n": 96,
+   "avg_ret_pct": -11.77,
+   "win_pct": 14.6
   },
   {
    "reason": "SCORE_BELOW_THRESHOLD",
    "n": 36,
-   "avg_ret_pct": -10.8,
-   "win_pct": 19.4
+   "avg_ret_pct": -9.64,
+   "win_pct": 22.2
   },
   {
    "reason": "MINT_AUTHORITY_ACTIVE",
    "n": 10,
-   "avg_ret_pct": -4.46,
+   "avg_ret_pct": -4.44,
    "win_pct": 10.0
   },
   {
