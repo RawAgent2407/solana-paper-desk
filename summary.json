@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-01T08:56:10Z",
+ "updated": "2027-01-01T14:32:41Z",
  "paper_only": true,
- "recordings": 85,
- "tokens": 11211,
+ "recordings": 86,
+ "tokens": 11340,
  "start_balance": 197.0,
  "stats": {
   "trades": 19,
@@ -20,8 +20,8 @@
   "stuck": 0
  },
  "decisions_by_stage": {
-  "SCOUT": 7096,
-  "FILTER": 4044,
+  "SCOUT": 7191,
+  "FILTER": 4078,
   "SIM": 21,
   "REVIEW": 50
  },
@@ -613,6 +613,13 @@
    "start": 1798773606,
    "trades": 0,
    "net_pnl": 0
+  },
+  {
+   "file": "rec_53116007754.jsonl",
+   "tokens": 129,
+   "start": 1798793797,
+   "trades": 0,
+   "net_pnl": 0
   }
  ],
  "trades": [
@@ -829,21 +836,21 @@
  "filter_counterfactual": [
   {
    "reason": "LOW_LIQUIDITY",
-   "n": 1727,
-   "avg_ret_pct": -16.61,
-   "win_pct": 7.4
+   "n": 1751,
+   "avg_ret_pct": -16.62,
+   "win_pct": 7.2
   },
   {
    "reason": "TOP10_CONCENTRATION",
-   "n": 1668,
-   "avg_ret_pct": -15.07,
+   "n": 1689,
+   "avg_ret_pct": -15.13,
    "win_pct": 8.2
   },
   {
    "reason": "LOW_VOLUME",
-   "n": 1313,
-   "avg_ret_pct": -15.08,
-   "win_pct": 7.1
+   "n": 1328,
+   "avg_ret_pct": -15.04,
+   "win_pct": 7.2
   },
   {
    "reason": "UNVERIFIED",
@@ -866,7 +873,7 @@
   {
    "reason": "MINT_AUTHORITY_ACTIVE",
    "n": 12,
-   "avg_ret_pct": -6.22,
+   "avg_ret_pct": -13.55,
    "win_pct": 8.3
   },
   {
